@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Таймер зворотного відліку</title>
+    <link rel="stylesheet" href="./src/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Таймер зворотного відліку</h1>
+      <div class="timer" id="timer">60:00</div>
+
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn">Старт</button>
+        <button id="pauseBtn" disabled>Пауза</button>
+        <button id="resetBtn">Скинути</button>
+      </div>
+
+      <div class="message" id="message"></div>
+    </div>
+
+    <script src="./src/js/main.js"></script>
+  </body>
+</html>
